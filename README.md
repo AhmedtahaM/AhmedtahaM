@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=0F766E&center=true&vCenter=true&width=540&height=56&lines=Frontend+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" alt="Software developer · React + Tailwind · IT intern at TMT" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=5EEAD4&center=true&vCenter=true&width=540&height=56&lines=Software+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=0F766E&center=true&vCenter=true&width=540&height=56&lines=Software+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=0F766E&center=true&vCenter=true&width=540&height=56&lines=Software+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" alt="Software developer · React + Tailwind · IT intern at TMT" />
+</picture>
 
-Alexandria, Egypt · open to remote work
+Alexandria, Egypt · open to remote work in Egypt and the Gulf
 
 </div>
 
@@ -48,12 +52,24 @@ Most of the repos below are pages for real businesses (a gym, a maritime company
 ### GitHub
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhmedtahaM&theme=github" alt="GitHub stats" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhmedtahaM&theme=github" alt="Languages by repository" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhmedtahaM&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhmedtahaM&theme=github" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhmedtahaM&theme=github" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhmedtahaM&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhmedtahaM&theme=github" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AhmedtahaM&theme=github" alt="Languages by repository" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedtahaM/AhmedtahaM/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedtahaM/AhmedtahaM/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedtahaM/AhmedtahaM/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/AhmedtahaM/AhmedtahaM/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+  </picture>
 </p>
 
 ---
