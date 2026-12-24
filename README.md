@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=0F766E&center=true&vCenter=true&width=540&height=56&lines=Frontend+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" alt="Frontend developer · React + Tailwind · IT intern at TMT" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=0F766E&center=true&vCenter=true&width=540&height=56&lines=Frontend+Developer;React+%2B+Tailwind;IT+Intern+at+TMT" alt="Software developer · React + Tailwind · IT intern at TMT" />
 
-Alexandria, Egypt · open to remote work in Egypt and the Gulf
+Alexandria, Egypt · open to remote work
 
 </div>
 
